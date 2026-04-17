@@ -1,0 +1,59 @@
+actual category:  AnnualCrop
+
+predicted wrong categories , n times
+
+{'HerbaceousVegetation': 7, 'PermanentCrop': 5, 'Highway': 3, 'Residential': 2, 'Forest': 1, 'Pasture': 1}
+
+actual category:  Forest
+
+predicted wrong categories , n times
+
+{'Pasture': 4, 'HerbaceousVegetation': 1, 'River': 2}
+
+actual category:  HerbaceousVegetation
+
+predicted wrong categories , n times
+
+{'Industrial': 1, 'Pasture': 5, 'Highway': 3, 'AnnualCrop': 6, 'PermanentCrop': 7, 'Residential': 2, 'Forest': 1, 'River': 1}
+
+actual category:  Highway
+
+predicted wrong categories , n times
+
+{'PermanentCrop': 5, 'Industrial': 5, 'AnnualCrop': 6, 'River': 7, 'HerbaceousVegetation': 10, 'Pasture': 2, 'Residential': 3, 'Forest': 1}
+
+actual category:  Industrial
+
+predicted wrong categories , n times
+
+{'AnnualCrop': 5, 'PermanentCrop': 9, 'Residential': 4, 'Highway': 4}
+
+actual category:  Pasture
+
+predicted wrong categories , n times
+
+{'Forest': 7, 'River': 19, 'AnnualCrop': 1, 'HerbaceousVegetation': 8, 'Residential': 1, 'Highway': 2}
+
+actual category:  PermanentCrop
+
+predicted wrong categories , n times
+
+{'River': 5, 'HerbaceousVegetation': 7, 'Highway': 2, 'AnnualCrop': 13, 'Pasture': 6, 'Residential': 1}
+
+actual category:  Residential
+
+predicted wrong categories , n times
+
+{'HerbaceousVegetation': 3, 'River': 7, 'Highway': 5, 'Pasture': 5, 'PermanentCrop': 8, 'Industrial': 3, 'AnnualCrop': 1}
+
+actual category:  River
+
+predicted wrong categories , n times
+
+{'PermanentCrop': 2, 'Pasture': 7, 'HerbaceousVegetation': 3, 'Industrial': 1, 'Residential': 2, 'AnnualCrop': 5, 'Highway': 7, 'Forest': 1}
+
+actual category:  SeaLake
+
+predicted wrong categories , n times
+
+{'Forest': 12, 'HerbaceousVegetation': 1, 'River': 1, 'Pasture': 1}
